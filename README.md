@@ -1,0 +1,2 @@
+# tradingworld
+competitive trading simulator
